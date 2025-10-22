@@ -1,5 +1,5 @@
 Welcome to the web wiki!
 
 
-[file:///C:/Users/heesu/Desktop/project/mood/mood.html](url)
+[기분 기록](file:///C:/Users/heesu/Desktop/project/mood/mood.html)
 
